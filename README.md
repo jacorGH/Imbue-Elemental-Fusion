@@ -89,3 +89,7 @@ Open Fusion Codex from the menu for the patterns. Nova, Shockwave, Strike and Pr
 ## Current verification
 
 Current build: syntax checks passed for all JavaScript and the native bundle script. An inline 390 × 844 mobile Chromium test verified the title, all ten hybrid match plans, the six-extra-tile cap, the ten-entry Fusion Codex, and Plasma Storm resolution, banner and canvas effects with no JavaScript errors. External images were not loaded in the inline test. Live PeerJS, actual GitHub Pages, installed PWA, physical iOS/Android and native signing/builds were not reverified. Prior-build test results above are historical.
+
+
+### Layout note
+This build adds extra top safe-area spacing for iPhone browser/PWA play so the header and battle UI sit lower and avoid the notch/status-bar area more reliably.
