@@ -1,7 +1,7 @@
 'use strict';
 // Private, unranked Fusion Rush duels. Signaling is lazy; game traffic uses WebRTC.
 const Online=(()=>{
- const VERSION=3, PREFIX='imbue-fusion-', RETRIES=[3000,6000,12000,24000,48000];
+ const VERSION=4, PREFIX='imbue-fusion-', RETRIES=[3000,6000,12000,24000,48000];
  let peer=null,conn=null,role=null,code='',remoteId='',remoteHero=0,session='',ready=false,loading=false,epoch=0,retryTimer=0,attemptTimer=0,attempts=0,lastRx=0,lastTx=0,lastHealthy=0,sent=0,received=0,seq=0,remoteSeq=-1,localHold=false,remoteHold=false,recovering=false,ended=false,libPromise=null;
  let myReady=false,friendReady=false,friendName='Friend',myRematch=false,friendRematch=false,rematchSent=0,lastEmoteRx=0,lastPing=0,latency=null;
  const $n=id=>document.getElementById(id), id=()=>Array.from(crypto.getRandomValues(new Uint8Array(5)),x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();
